@@ -7,11 +7,11 @@ const LOOP = 16; // seconds per animation cycle
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 // from no activity to the most active days: [top, front, side]
 const LEVELS = [
-  ["#2b2478", "#201a60", "#1a1450"],
-  ["#5b45d6", "#4332ab", "#35278a"],
-  ["#8b4cf0", "#6b36c4", "#562a9e"],
-  ["#c552ee", "#9a3abe", "#7c2e9a"],
-  ["#ff8ce6", "#d25cba", "#ab4896"],
+  ["#2a129c", "#1d0c78", "#170962"],
+  ["#8f7bff", "#6a54ec", "#523ec6"],
+  ["#c46cff", "#9c46e2", "#7c32bc"],
+  ["#ff5cee", "#cc3cc2", "#a22c9c"],
+  ["#ffc2f4", "#f286d0", "#cc64ae"],
 ];
 const ORIGIN = [66, 168];
 const WEEK = [13.9, 2.1]; // screen offset from one week to the next
@@ -97,14 +97,14 @@ export function render(days) {
 <style>
 text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;text-anchor:middle}
 .title{font-size:17px;font-weight:600;fill:#fff;text-anchor:start}
-.value{font-size:26px;font-weight:700;fill:#ff9df0}
-.label{font-size:11.5px;fill:#c9bdf5}
+.value{font-size:26px;font-weight:700;fill:#ff9df4}
+.label{font-size:11.5px;fill:#e3d9ff}
 .count{font-size:13px;font-weight:700;fill:#fff}
 .left{text-anchor:start}
 ${css}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b3a"/><stop offset=".6" stop-color="#171060"/><stop offset="1" stop-color="#25166e"/></linearGradient></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c12b0"/><stop offset=".45" stop-color="#4316e0"/><stop offset=".75" stop-color="#2a10a4"/><stop offset="1" stop-color="#12084e"/></linearGradient></defs>
 <rect width="847" height="392" rx="14" fill="url(#bg)"/>
 <text x="24" y="38" class="title">My contributions · last 12 months</text>
 <text x="24" y="60" class="label left">Each block is one day. Taller and brighter means more activity.</text>
