@@ -21,8 +21,8 @@
 
 I'm **Luis**, a **Computer Engineer** from the **National University of La Matanza (UNLaM)**, working as a **Full-Stack Developer** with a strong focus on reliable server-side applications.
 
-- 💼 **Now:** Full-Stack Developer building with **Java / Spring Boot** and **Angular / React**.
-- 🧭 **Before:** Backend Developer working with **NestJS** and **TypeScript**: REST APIs, third-party integrations and query optimization. In the industry since 2025.
+- 💼 **In the industry since 2025**, building and maintaining backend services and web applications.
+- 🧩 **What I've worked on:** microservices and REST APIs with hexagonal architecture, generative AI agents for text and voice with RAG knowledge bases, third-party integrations through APIs and webhooks, database modeling and query optimization, and automated testing.
 - 🌍 **English:** **B2 First Certificate**, comfortable communicating and working with technical documentation.
 
 I believe being a good engineer is about constant growth and humility. Feel free to connect! 🤝
