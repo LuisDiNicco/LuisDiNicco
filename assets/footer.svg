@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 847 24" width="847" height="24">
+<style>.g{animation:g 8s ease-in-out infinite alternate}@keyframes g{from{transform:translateX(-250px)}to{transform:translateX(250px)}}</style>
+<defs><linearGradient id="l"><stop offset="0" stop-color="#6d28d9" stop-opacity="0"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#6d28d9" stop-opacity="0"/></linearGradient>
+<radialGradient id="d"><stop offset="0" stop-color="#ff8cf0"/><stop offset="1" stop-color="#ff8cf0" stop-opacity="0"/></radialGradient></defs>
+<rect y="11.4" width="847" height="1.2" fill="url(#l)"/>
+<ellipse class="g" cx="423.5" cy="12" rx="60" ry="3" fill="url(#d)"/>
+</svg>
