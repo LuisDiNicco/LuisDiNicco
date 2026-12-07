@@ -1,101 +1,79 @@
-<h1 align="center"><b>👋 Hi, Welcome to my Github Profile! I'm Luis Di Nicco </b></h1>
-
 <p align="center">
-  <b>Computer Engineering Student @UNLaM | Backend Developer</b>
+  <img src="./assets/banner.svg" width="100%" alt="Luis Di Nicco - Computer Engineer, Full-Stack Developer" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-demetrio-di-nicco"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:diniccoluis@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1200&color=C04DF0&center=true&vCenter=true&width=620&lines=Building+reliable+software+end+to+end;Turning+complex+problems+into+simple+solutions;Always+learning%2C+always+improving" alt="Building reliable software end to end. Turning complex problems into simple solutions. Always learning, always improving." />
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Bienvenida" width="400px">
+  <a href="https://www.linkedin.com/in/luis-demetrio-di-nicco"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
+  <a href="mailto:diniccoluis@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email" /></a>
 </p>
 
-## 👨‍💻 About Me:
+<p align="center">
+  <a href="https://luisdinicco.github.io/en/"><img src="./assets/btn-portfolio.svg" height="52" alt="Visit my portfolio" /></a>
+</p>
 
-Hi, I'm **Luis**, a **Backend Developer** with a focus on building reliable server-side applications. I am currently in my **final year of Computer Engineering** at the **National University of La Matanza (UNLaM)**.
+## 👨‍💻 About Me
 
-* 💼 **Backend Developer**: I’ve been working in the industry for the past few months, applying my knowledge to real-world projects and learning something new every day.
-* 🎓 **Advanced Engineering Student**: Currently finishing my degree, which gives me a strong theoretical and analytical foundation for solving complex problems.
-* 🛠️ **Tech Focus**: I mainly work with **TypeScript** and **NestJS**, always striving for clean code and good practices.
-* 🌍 **English Skills**: I hold the **B2 First Certificate**, so I'm comfortable communicating and reading technical documentation in English.
+<h3 align="center">👋 Hi, welcome to my GitHub profile!</h3>
 
-I'm a firm believer that being a good engineer is about constant growth and humility. Feel free to connect! 🤝
+I'm **Luis**, a **Computer Engineer** from the **National University of La Matanza (UNLaM)**, working as a **Full-Stack Developer** with a strong focus on reliable server-side applications.
 
----
+- 💼 **Now:** Full-Stack Developer building with **Java / Spring Boot** and **Angular / React**.
+- 🧭 **Before:** Backend Developer working with **NestJS** and **TypeScript**: REST APIs, third-party integrations and query optimization. In the industry since 2025.
+- 🌍 **English:** **B2 First Certificate**, comfortable communicating and working with technical documentation.
+
+I believe being a good engineer is about constant growth and humility. Feel free to connect! 🤝
+
+<p align="center">
+  <img src="./assets/coding-night.svg" alt="Illustration of a developer coding at night" width="100%" />
+</p>
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="30%"><b>Programming Languages</b></td>
-      <td>
-        <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-plain.svg" title="JAVA" alt="JAVA" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Backend & API</b></td>
-      <td>
-        <img src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" title="NestJS" alt="NestJS" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/swagger/swagger-original.svg" title="Swagger" alt="Swagger" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="40" height="40"/>&nbsp;
-        <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=restapi&logoColor=white" alt="REST API" height="30"/>&nbsp;
-        <img src="https://img.shields.io/badge/MQTT-3C2248?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" height="30"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Databases</b></td>
-      <td>
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mariadb/mariadb-original-wordmark.svg" title="MariaDB" alt="MariaDB" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" title="SQL Server" alt="SQL Server" width="40" height="40"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Dev Tools & DevOps</b></td>
-      <td>
-        <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-plain.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/powershell/powershell-original.svg" title="PowerShell" alt="PowerShell" width="40" height="40"/>
-      </td>
-    </tr>
-      <tr>
-      <td><b>Web Technologies</b></td>
-      <td>
-        <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" title="HTML" alt="HTML" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original-wordmark.svg" title="CSS" alt="CSS" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 📊 GitHub Stats:
+<p align="center"><strong>Day to day</strong></p>
 
 <p align="center">
-  <a href="https://github.com/luisdinicco">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=luisdinicco&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats" height="150" />
-  </a>
-  <a href="https://github.com/luisdinicco">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=luisdinicco&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts" alt="Java, Spring Boot, Angular, React, TypeScript" />
 </p>
 
-## 🏆 GitHub Trophies:
+<p align="center"><strong>Also work with</strong></p>
+
+<div align="center">
+
+| Area | Technologies |
+| :--- | :--- |
+| **Java ecosystem** | ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square) |
+| **Node & web** | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Databases** | ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Tooling & messaging** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white) |
+| **University background** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+
+</div>
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats" height="165" />
+  <img src="./assets/top-langs.svg" alt="Most used languages" height="165" />
+</p>
+
+## 🏆 GitHub Trophies
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=luisdinicco&theme=tokyonight&column=8" alt="luisdinicco" />
+    <img src="./assets/trophies.svg" alt="GitHub trophies" />
   </a>
+</p>
+
+## 📈 My Last 12 Months
+
+<p align="center">
+  <img src="./assets/activity.svg" alt="Animated 3D map of my contributions in the last 12 months" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>

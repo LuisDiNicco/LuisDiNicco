@@ -1,0 +1,71 @@
+name: Update profile assets
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # daily, 03:17 in Buenos Aires
+  workflow_dispatch:
+  push: # also runs when the generator itself changes, on any branch
+    paths: [".github/workflows/profile-assets.yml", ".github/scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&show_icons=true&locale=en
+          path: assets/stats.svg
+          # STATS_TOKEN (optional) also counts private repositories
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css,scss,cobol,blade&size_weight=0.5&count_weight=0.5
+          path: assets/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      # Trophies are rendered here from the project's source, not by a web service
+      - name: Get trophy renderer
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: ryo-ma/github-profile-trophy
+          ref: 43736b50a82fca73c8df1c81abb40aa03519975c
+          path: trophy-src
+
+      - name: Set up Deno
+        uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          deno-version: v2.x
+
+      - name: Trophies
+        env:
+          GITHUB_TOKEN1: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: >
+          deno run --no-lock --allow-net --allow-env --allow-read --allow-write=assets
+          --config trophy-src/deno.json
+          .github/scripts/render-trophies.ts "${{ github.repository_owner }}" assets/trophies.svg
+
+      - name: Activity summary
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/render-activity.mjs "${{ github.repository_owner }}" assets/activity.svg
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update profile assets"
+          git push
