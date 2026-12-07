@@ -54,7 +54,7 @@ jobs:
         run: >
           deno run --no-lock --allow-net --allow-env --allow-read --allow-write=assets
           --config trophy-src/deno.json
-          .github/scripts/render-trophies.ts "${{ github.repository_owner }}" assets/trophies.svg
+          .github/scripts/render-trophies.ts "${{ github.repository_owner }}" assets/trophies.svg assets/trophies-mobile.svg
 
       - name: Activity summary
         env:

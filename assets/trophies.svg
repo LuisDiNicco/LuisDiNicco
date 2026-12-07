@@ -1,8 +1,8 @@
 
     <svg
-      width="880"
-      height="220"
-      viewBox="0 0 880 220"
+      width="990"
+      height="110"
+      viewBox="0 0 990 110"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -768,8 +768,8 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         </svg>
         
         <svg
-          x="0"
-          y="110"
+          x="880"
+          y="0"
           width="110"
           height="110"
           viewBox="0 0 110 110"

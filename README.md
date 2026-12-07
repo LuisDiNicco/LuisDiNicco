@@ -64,7 +64,10 @@ I believe being a good engineer is about constant growth and humility. Feel free
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="./assets/trophies.svg" alt="GitHub trophies" />
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/trophies-mobile.svg" />
+      <img src="./assets/trophies.svg" alt="GitHub trophies" width="100%" />
+    </picture>
   </a>
 </p>
 
