@@ -7,17 +7,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-demetrio-di-nicco"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:diniccoluis@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/luis-demetrio-di-nicco"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
+  <a href="mailto:diniccoluis@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <a href="https://luisdinicco.github.io/en/"><img src="./assets/btn-portfolio.svg" height="52" alt="Visit my portfolio" /></a>
 </p>
 
 ## 👨‍💻 About Me
-
-<picture>
-  <source media="(max-width: 767px)" srcset="./assets/coding-night.svg" width="1000" />
-  <source media="(max-width: 1011px)" srcset="./assets/coding-night.svg" width="260" />
-  <img align="right" src="./assets/coding-night.svg" alt="Illustration of a developer coding at night" width="370" />
-</picture>
 
 <h3 align="center">👋 Hi, welcome to my GitHub profile!</h3>
 
@@ -29,17 +27,21 @@ I'm **Luis**, a **Computer Engineer** from the **National University of La Matan
 
 I believe being a good engineer is about constant growth and humility. Feel free to connect! 🤝
 
-<br clear="right" />
+<p align="center">
+  <img src="./assets/coding-night.svg" alt="Illustration of a developer coding at night" width="100%" />
+</p>
 
 ## 🛠️ Tech Stack
 
-**Day to day**
+<p align="center"><strong>Day to day</strong></p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts" alt="Java, Spring Boot, Angular, React, TypeScript" />
 </p>
 
-**Also work with**
+<p align="center"><strong>Also work with</strong></p>
+
+<div align="center">
 
 | Area | Technologies |
 | :--- | :--- |
@@ -49,13 +51,7 @@ I believe being a good engineer is about constant growth and humility. Feel free
 | **Tooling & messaging** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white) |
 | **University background** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
-## 🚀 Portfolio
-
-My experience and projects, in one place:
-
-<p align="center">
-  <a href="https://luisdinicco.github.io/en/"><img src="https://img.shields.io/badge/Visit_my_portfolio-1a1b27?style=for-the-badge&logo=astro&logoColor=white" height="40" alt="Visit my portfolio" /></a>
-</p>
+</div>
 
 ## 📊 GitHub Activity
 
@@ -76,15 +72,6 @@ My experience and projects, in one place:
 
 <p align="center">
   <img src="./assets/activity.svg" alt="Animated 3D map of my contributions in the last 12 months" width="100%" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <img src="./assets/snake.svg" alt="Snake eating my contribution graph" width="100%" />
-  </picture>
 </p>
 
 <p align="center">

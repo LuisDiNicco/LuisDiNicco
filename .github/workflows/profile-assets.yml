@@ -56,18 +56,6 @@ jobs:
           --config trophy-src/deno.json
           .github/scripts/render-trophies.ts "${{ github.repository_owner }}" assets/trophies.svg
 
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake.svg
-            assets/snake-dark.svg?palette=github-dark
-
-      # snk has no speed option: shorten every duration in the generated files
-      - name: Speed up the snake
-        run: perl -pi -e 's/(\d+)ms/int($1*0.45)."ms"/ge' assets/snake.svg assets/snake-dark.svg
-
       - name: Activity summary
         env:
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
