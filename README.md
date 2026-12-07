@@ -13,9 +13,13 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="./assets/coding-night.svg" alt="Illustration of a developer coding at night" width="370"/>
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/coding-night.svg" width="1000" />
+  <source media="(max-width: 1011px)" srcset="./assets/coding-night.svg" width="260" />
+  <img align="right" src="./assets/coding-night.svg" alt="Illustration of a developer coding at night" width="370" />
+</picture>
 
-👋 Hi, welcome to my GitHub profile! 
+<h3 align="center">👋 Hi, welcome to my GitHub profile!</h3>
 
 I'm **Luis**, a **Computer Engineer** from the **National University of La Matanza (UNLaM)**, working as a **Full-Stack Developer** with a strong focus on reliable server-side applications.
 
@@ -68,10 +72,10 @@ My experience and projects, in one place:
   </a>
 </p>
 
-## 🌌 Contributions in 3D
+## 📈 My Last 12 Months
 
 <p align="center">
-  <img src="./profile-3d-contrib/violet-night.svg" alt="3D view of my contributions over the last year" width="100%" />
+  <img src="./assets/activity.svg" alt="Animated 3D map of my contributions in the last 12 months" width="100%" />
 </p>
 
 ## 🐍 Contribution Snake
